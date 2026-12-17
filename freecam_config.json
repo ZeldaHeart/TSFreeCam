@@ -1,0 +1,14 @@
+{
+  "speed": 8.0,
+  "fast_mul": 4.0,
+  "slow_mul": 0.25,
+  "mouse_sens": 0.0024,
+  "invert_y": false,
+  "pitch_limit": 88.0,
+  "key_yaw_rate": 1.2,
+  "key_pitch_rate": 0.9,
+  "crawl_mul": 0.1,
+  "fov_scale_view": true,
+  "fov_scale_move": false,
+  "fov_scale_power": 1.0
+}

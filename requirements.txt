@@ -1,0 +1,5 @@
+# Runtime
+numpy
+
+# Only needed to build the standalone exe with dev/TSFreeCam.spec:
+# pyinstaller
